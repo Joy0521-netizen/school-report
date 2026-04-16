@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沙田區升中數據分析報告 - 2026版本</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e67e22;
+            --success: #27ae60;
+            --bg: #f4f7f6;
+        }
+        body { font-family: "PingFang HK", "Microsoft JhengHei", sans-serif; line-height: 1.6; color: var(--primary); background-color: var(--bg); margin: 0; padding: 20px; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { color: var(--primary); border-bottom: 3px solid var(--secondary); padding-bottom: 10px; text-align: center; }
+        h2 { color: var(--accent); border-left: 5px solid var(--accent); padding-left: 10px; margin-top: 30px; }
+        
+        .summary-box { background: #ebf5fb; border-radius: 8px; padding: 20px; margin: 20px 0; border-left: 5px solid var(--secondary); }
+        .score-card { display: flex; justify-content: space-around; background: #fff; padding: 15px; border-radius: 8px; border: 1px solid #ddd; margin-bottom: 20px; text-align: center; }
+        .score-item { flex: 1; }
+        .score-value { font-size: 24px; font-weight: bold; color: var(--secondary); display: block; }
+        .score-label { font-size: 14px; color: #7f8c8d; }
+
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; background: white; font-size: 15px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+        th { background-color: var(--secondary); color: white; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        
+        .trend-up { color: #e74c3c; font-weight: bold; }
+        .highlight-band { background: #d5f5e3; color: #1d8348; padding: 3px 8px; border-radius: 4px; font-weight: bold; }
+        
+        .strategy-box { background: #fdf2e9; border: 1px solid #fad7a0; padding: 20px; border-radius: 8px; margin-top: 20px; }
+        .footer { text-align: center; font-size: 0.85em; color: #7f8c8d; margin-top: 40px; border-top: 1px solid #eee; padding-top: 20px; }
+        
+        @media (max-width: 600px) {
+            .score-card { flex-direction: column; gap: 10px; }
+            table { font-size: 13px; }
+            th, td { padding: 8px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎓 升中數據分析與選校報告</h1>
+    
+    <div class="summary-box">
+        <strong>核心摘要：</strong> 該生表現出極其強大的後勁，呈分試排名從 <b>57名</b> 大幅躍升至 <b>16名</b>。主科（中英數常）全面回歸 90+ 分水平，數理強項明顯。
+    </div>
+
+    <h2>📈 成績與排名走勢</h2>
+    <div class="score-card">
+        <div class="score-item">
+            <span class="score-label">呈一排名</span>
+            <span class="score-value">57</span>
+        </div>
+        <div class="score-item">
+            <span class="score-label">呈二排名</span>
+            <span class="score-value">37</span>
+        </div>
+        <div class="score-item">
+            <span class="score-label">呈三排名</span>
+            <span class="score-value" style="color:#e74c3c;">16</span>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>學科</th>
+                <th>呈三成績</th>
+                <th>等次</th>
+                <th>優勢評估</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>中文 / 英文</td>
+                <td>94 / 95</td>
+                <td>A / A</td>
+                <td>語文能力達 Band 1A，具備英中實力</td>
+            </tr>
+            <tr>
+                <td>數學 / 常識</td>
+                <td>93 / 96</td>
+                <td>A / A</td>
+                <td>邏輯思維強，適合 STEM/數理發展</td>
+            </tr>
+            <tr>
+                <td>預估組別</td>
+                <td colspan="3"><span class="highlight-band">Band 1B (穩定進階)</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>🏫 沙田校網建議目標 (EMI 英中)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>學校名稱</th>
+                <th>組別</th>
+                <th>特色</th>
+                <th>ASD/ADHD 適合度</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>沙田培英中學</td>
+                <td>1B</td>
+                <td>數理基礎紮實，校風溫暖</td>
+                <td>★★★★★ (高)</td>
+            </tr>
+            <tr>
+                <td>沙田崇真中學</td>
+                <td>1A-1B</td>
+                <td>電子學習，強調多元智慧</td>
+                <td>★★★★★ (極高)</td>
+            </tr>
+            <tr>
+                <td>賽馬會體藝中學</td>
+                <td>1B-1C</td>
+                <td>自主收生，空間廣闊</td>
+                <td>★★★★☆ (合適)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="strategy-box">
+        <h2>💡 專業選校策略 (針對 ASD+ADHD)</h2>
+        <ul>
+            <li><b>放棄 Band 2 選項：</b> 以第 16 名的爆發力，絕對不應首選「釋覺光法師中學」等 Band 2 學校。</li>
+            <li><b>主攻數理優勢：</b> 孩子數理強，應選擇物理/化學/M1/M2 開班齊全的英中，這類環境能讓 ASD 孩子更專注。</li>
+            <li><b>填表策略：</b> 乙部首三位應全部留給 Band 1 英文中學。甲部可大膽填寫呂明才或沙田官立嘗試抽籤。</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        本報告由 AI 助理 MUMU 🕯️ 針對 2026 升中趨勢整合生成<br>
+        數據僅供參考，建議與小學老師進行最後確認。
+    </div>
+</div>
+
+</body>
+</html>
